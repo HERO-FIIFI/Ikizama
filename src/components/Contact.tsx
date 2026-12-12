@@ -6,7 +6,6 @@ const links = [
   { label: 'Email', href: `mailto:${socials.email}`, external: false },
   { label: 'LinkedIn', href: socials.linkedin, external: true },
   { label: 'GitHub', href: socials.github, external: true },
-  { label: 'Download CV', href: socials.cv, external: true },
 ]
 
 export function Contact() {

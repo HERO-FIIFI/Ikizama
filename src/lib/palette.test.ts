@@ -28,3 +28,7 @@ test('moveIndex wraps in both directions and survives empty lists', () => {
 test('Path command opens the full Path page', () => {
   assert.equal(createCommands().find((command) => command.id === 'path')?.href, '/path')
 })
+
+test('does not offer a CV download before a public PDF is available', () => {
+  assert.equal(createCommands().some((command) => command.id === 'cv' || command.href === '/cv.pdf'), false)
+})

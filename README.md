@@ -32,9 +32,9 @@ npm run og               # regenerate public/og.png (needs Chrome)
 
 ## Before deploying
 
-- Drop your CV at `public/cv.pdf`.
+- The CV download is hidden until a CV approved for public sharing is available.
 - Confirm the start year of the current role in `socials.ts` (`Present` only until then).
-- `/path` needs the SPA fallback: `dist/404.html` covers GitHub Pages; Netlify/Vercel need a rewrite of `/*` → `/index.html` (or `cleanUrls`). Canonical URLs are computed from the deployed origin at runtime.
+- `/path` needs the SPA fallback: `dist/404.html` covers GitHub Pages; `vercel.json` rewrites only `/path` to `/index.html` on Vercel. Canonical URLs are computed from the deployed origin at runtime.
 - GitHub Pages project site? Set `base: '/<repo>/'` in `vite.config.ts`.
 
 ## Design notes
