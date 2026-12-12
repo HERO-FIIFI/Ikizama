@@ -1,9 +1,7 @@
-// TODO: drop cv.pdf into /public.
 export const socials = {
   email: 'fiifiandy000@gmail.com',
   github: 'https://github.com/HERO-FIIFI',
   linkedin: 'https://www.linkedin.com/in/andy-fiifi-ashong/',
-  cv: '/cv.pdf',
   seamsoft: 'https://seamsoftlabs.com',
 } as const
 

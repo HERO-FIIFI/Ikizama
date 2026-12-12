@@ -23,7 +23,6 @@ export function createCommands(): Command[] {
     { id: 'eng', label: 'Explore engineering', keywords: 'skills how i build', group: 'Navigate', href: '#engineering' },
     { id: 'path', label: 'Explore My Dao', keywords: 'timeline career history path', group: 'Navigate', href: '/path' },
     { id: 'contact', label: 'Contact Andy', keywords: 'email hire', group: 'Connect', href: '#contact' },
-    { id: 'cv', label: 'Download CV', keywords: 'resume pdf', group: 'Connect', href: socials.cv },
     { id: 'gh', label: 'Open GitHub', keywords: 'code repositories', group: 'Connect', href: socials.github },
     { id: 'li', label: 'Open LinkedIn', keywords: 'profile network', group: 'Connect', href: socials.linkedin },
   ]
